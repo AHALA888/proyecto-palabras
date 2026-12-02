@@ -54,7 +54,38 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
   // Calcular la compacidad de los grupos: la distancia máxima entre sus miembros
   // Calcular la dispersión de los grupos: para todos los elementos de cada grupo, calcular la distancia mínima a los centroides de los demás grupos y, después, el mínimo de esas distancias.
   // Calcular el índice CVI
-  return 0.0;
+	int i, j, m, n;
+	double d, disp_min = DBL_MAX, suma_comp = 0.0;
+
+	//#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
+	for (i = 0; i < num_clusters; i++) {
+		//Inicializar distancia maxima
+		double cmax = 0.0;
+		int nm = grupos[i].num;
+
+		for(m = 0; m < nm; m++) {
+			int a = grupos[i].elem[m];
+
+			for (n = m +1; n<nm ; n++) {
+				//Calcula la distancia en maxima de cada grupo 
+				d = dist_pal(pal[a], pal[grupos[i].elem[n]]);
+				if ( d > cmax) cmax = d;
+				//Si la distancia del grupo es mayor a la maxima pone la actual como maxima
+			}
+
+			for (j = 0; j < num_clusters; j++) {
+				//Calcula la dispersion minima de cada grupo
+				if (j == 1) continue;
+				d = dist_pal(pal[a], cent[j]);
+				if (d < disp_min) disp_min = d;
+				//Si la dispersion del grupo es menor a la dispersion minima, pone la actual como minima
+			}
+		}
+
+		compacidad[i] = (float)cmax;
+		suma_comp += cmax;
+	}
+  	return (suma_comp / num_clusters) / disp_min ;
 }
 
 
