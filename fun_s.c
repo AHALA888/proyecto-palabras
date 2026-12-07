@@ -35,9 +35,28 @@ double dist_pal(float *pal1, float *pal2){
        Salida:   grupo   vector de tamaño EMAX, con el grupo correspondiente a cada palabra
 ******************************************************************************************/
 void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *grupo){
-    // POR HACER
-    // grupo: centroide más cercano a cada elemento; ese elemento es su «grupo»
+	int i,j;
+	double d,dmin;
+	for (i=0;i<num_pal;i++){
+		dmin=DBL_MAX;
+		grupo[i]=0;
+		for (j=0;j<num_clusters;j++){
+			d=dist_pal(pal[i],cent[j]);
+			if (d<dmin){
+			dmin=d;
+			grupo[i]=j;
+
+			}
+		}
+	} 
 }
+
+
+
+
+ // POR HACER
+    // grupo: centroide más cercano a cada elemento; ese elemento es su «grupo»
+
 
 
 /* 3 - Validación de la clasificación: compacidad de los grupos y de los centroides
