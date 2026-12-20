@@ -89,9 +89,9 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 ******************************************************************************************/
 double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[][DIMENSIONES], float *compacidad){
   // POR HACER
-  // Calcular la compacidad de los grupos: la distancia m�xima entre sus miembros
-  // Calcular la dispersi�n de los grupos: para todos los elementos de cada grupo, calcular la distancia m�nima a los centroides de los dem�s grupos y, despu�s, el m�nimo de esas distancias.
-  // Calcular el �ndice CVI
+  // Calcular la compacidad de los grupos: la distancia m�xima entre sus miembros
+  // Calcular la dispersi�n de los grupos: para todos los elementos de cada grupo, calcular la distancia m�nima a los centroides de los dem�s grupos y, despu�s, el m�nimo de esas distancias.
+  // Calcular el �ndice CVI
 	int i, j, m, n;
 	double d, disp_min = DBL_MAX, suma_comp = 0.0;
 
@@ -131,14 +131,63 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 
        Entrada:  grupos   lista de miembros de los grupos (vector de structs de tamaï¿½o num_clusters: palabras y cantidad)
                  area     informaciï¿½n sobre las areas (EMAX x TEMAS)
-       Salida:   dist_area anï¿½lisis de las areas: medianas mï¿½ximas y mï¿½nimas, y sus grupos
+       Salida:   dist_area anï¿½lisis de las areas: medianas mï¿½ximas y mï¿½nimas, y sus grupos -> array de struct analisis
 ******************************************************************************************/
 void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisis *dist_area){
-  // POR HACER
-  // Procesar la informaciï¿½n de las areas UNESCO entre los miembros de cada grupo:
-  //   Mediana de las medidas de pertenencia a cada ï¿½rea UNESCO.
-  //   Para cada cï¿½digo UNESCO, encontrar las medianas mï¿½xima y mï¿½nima, e identificar el grupo correspondiente.
+    for (int tema=0;tema<TEMAS;tema++) // Recorrer todos los temas de area[EMAX][TEMAS].
+    {
+        struct analisis dist_area_aux;
+        dist_area_aux.mmax = 0;
+        dist_area_aux.mmin = 1;
+
+        for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
+        {
+
+            float aux[grupos[cluster].num];
+            for (int pal=0;pal=grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
+            {
+                aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
+            }
+
+            //Ordenar el vector auxiliar para calcular la mediana.
+            int ordenado = 0;
+            while (ordenado == 0)
+            {
+                ordenado = 1;
+                float valor_aux; // Variable auxiliar para hacer el intercambio
+                for (int actual;actual<grupos[cluster].num-1;actual++)
+                {
+                    if (aux[actual]>aux[actual+1])
+                    {
+                        ordenado = 0;
+                        valor_aux = aux[actual+1];
+                        aux[actual+1] = aux[actual];
+                        aux[actual] = valor_aux;
+                    }
+                }
+
+            }
+
+            // Calcular la mediana y comparar con valores mínimos y máximos.
+
+            float mediana_actual = aux[(grupos[cluster].num)/2];
+            if (mediana_actual < dist_area_aux.mmin)
+            {
+                dist_area_aux.mmin = mediana_actual;
+                dist_area_aux.grupo_min = cluster;
+            }
+            else if (mediana_actual > dist_area_aux.mmax)
+            {
+                    dist_area_aux.mmax = mediana_actual;
+                    dist_area_aux.grupo_max = cluster;
+            }
+        }
+        // Guardar el analisis del tema actual en la posición correspondiente.
+        dist_area[tema] = dist_area_aux;
+    }
+
 }
+
 
 
 // OTRAS FUNCIONES DEL PROGRAMA PRINCIPAL
