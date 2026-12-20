@@ -10,9 +10,11 @@
 #include <float.h>      // DBL_MAX
 #include <string.h>
 #include <omp.h>
+#include <time.h>
 
 #include "def_gp.h"   // definiciones de constantes y estructuras de datos
 
+// Definiciones de tiempo
 
 /* 1 - Funciï¿½n para calcular la distancia entre dos palabras
        (distancia del coseno)
@@ -54,7 +56,8 @@ double dist_pal(float *pal1, float *pal2){
        Salida:   grupo   vector de tamaï¿½o EMAX, con el grupo correspondiente a cada palabra
 ******************************************************************************************/
 void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *grupo){
-	int i,j;
+
+    int i,j;
 	double d,dmin;
 	for (i=0;i<num_pal;i++){
 		dmin=DBL_MAX;
@@ -67,7 +70,7 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 
 			}
 		}
-	} 
+	}
 }
 
 
@@ -95,9 +98,8 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 	int i, j, m, n;
 	double d, disp_min = DBL_MAX, suma_comp = 0.0;
 
-	//#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
 	for (i = 0; i < num_clusters; i++) {
-		//Inicializar distancia maxima
+		//Inicializa>r distancia maxima
 		double cmax = 0.0;
 		int nm = grupos[i].num;
 
@@ -134,52 +136,79 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
        Salida:   dist_area anï¿½lisis de las areas: medianas mï¿½ximas y mï¿½nimas, y sus grupos -> array de struct analisis
 ******************************************************************************************/
 void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisis *dist_area){
+
     for (int tema=0;tema<TEMAS;tema++) // Recorrer todos los temas de area[EMAX][TEMAS].
     {
         struct analisis dist_area_aux;
-        dist_area_aux.mmax = 0;
-        dist_area_aux.mmin = 1;
+        dist_area_aux.mmax = -FLT_MAX; // Valor float más grande/pequeño posible
+        dist_area_aux.mmin = FLT_MAX;
+        dist_area_aux.grupo_max = -1;
+        dist_area_aux.grupo_min = -1;
 
-        for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
+        #pragma omp parallel
         {
 
-            float aux[grupos[cluster].num];
-            for (int pal=0;pal=grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
-            {
-                aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
-            }
+            struct analisis dist_area_local;
+            dist_area_local.mmax = -FLT_MAX;
+            dist_area_local.mmin = FLT_MAX;
+            dist_area_local.grupo_max = -1;
+            dist_area_local.grupo_min = -1;
 
-            //Ordenar el vector auxiliar para calcular la mediana.
-            int ordenado = 0;
-            while (ordenado == 0)
+            #pragma omp for nowait
+            for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
             {
-                ordenado = 1;
-                float valor_aux; // Variable auxiliar para hacer el intercambio
-                for (int actual;actual<grupos[cluster].num-1;actual++)
+                int n = grupos[cluster].num;
+                float *aux = malloc(n*sizeof(float)); // Creo un array aux con el mismo tamaño como número de palabra en el grupo correspondiente.
+                for (int pal=0;pal<grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
                 {
-                    if (aux[actual]>aux[actual+1])
-                    {
-                        ordenado = 0;
-                        valor_aux = aux[actual+1];
-                        aux[actual+1] = aux[actual];
-                        aux[actual] = valor_aux;
-                    }
+                    aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
                 }
 
-            }
+                //Ordenar el vector auxiliar para calcular la mediana.
+                int ordenado = 0;
+                while (ordenado == 0)
+                {
+                    ordenado = 1;
+                    float valor_aux; // Variable auxiliar para hacer el intercambio
+                    for (int actual=0;actual<grupos[cluster].num-1;actual++)
+                    {
+                        if (aux[actual]>aux[actual+1])
+                        {
+                            ordenado = 0;
+                            valor_aux = aux[actual+1];
+                            aux[actual+1] = aux[actual];
+                            aux[actual] = valor_aux;
+                        }
+                    }
 
-            // Calcular la mediana y comparar con valores mínimos y máximos.
+                }
 
-            float mediana_actual = aux[(grupos[cluster].num)/2];
-            if (mediana_actual < dist_area_aux.mmin)
-            {
-                dist_area_aux.mmin = mediana_actual;
-                dist_area_aux.grupo_min = cluster;
+                // Calcular la mediana y comparar con valores mínimos y máximos.
+                float mediana_actual = aux[n/2];
+                free(aux);
+                if (mediana_actual < dist_area_local.mmin)
+                {
+                    dist_area_local.mmin = mediana_actual;
+                    dist_area_local.grupo_min = cluster;
+                }
+                if (mediana_actual > dist_area_local.mmax)
+                {
+                    dist_area_local.mmax = mediana_actual;
+                    dist_area_local.grupo_max = cluster;
+                }
             }
-            else if (mediana_actual > dist_area_aux.mmax)
+            #pragma omp critical
             {
-                    dist_area_aux.mmax = mediana_actual;
-                    dist_area_aux.grupo_max = cluster;
+                if (dist_area_local.mmin<dist_area_aux.mmin)
+                {
+                    dist_area_aux.mmin = dist_area_local.mmin;
+                    dist_area_aux.grupo_min = dist_area_local.grupo_min;
+                }
+                if (dist_area_local.mmax>dist_area_aux.mmax)
+                {
+                    dist_area_aux.mmax = dist_area_local.mmax;
+                    dist_area_aux.grupo_max = dist_area_local.grupo_max;
+                }
             }
         }
         // Guardar el analisis del tema actual en la posición correspondiente.
