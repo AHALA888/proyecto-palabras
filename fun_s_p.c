@@ -95,7 +95,7 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 	int i, j, m, n;
 	double d, disp_min = DBL_MAX, suma_comp = 0.0;
 
-	//#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
+	#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
 	for (i = 0; i < num_clusters; i++) {
 		//Inicializar distancia maxima
 		double cmax = 0.0;
