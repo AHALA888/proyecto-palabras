@@ -56,6 +56,7 @@ double dist_pal(float *pal1, float *pal2){
 void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *grupo){
 	int i,j;
 	double d,dmin;
+ 	#pragma omp parallel for private(j,d,dmin)
 	for (i=0;i<num_pal;i++){
 		dmin=DBL_MAX;
 		grupo[i]=0;
@@ -69,7 +70,6 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 		}
 	} 
 }
-
 
 
 
