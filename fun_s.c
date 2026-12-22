@@ -144,7 +144,7 @@ void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisi
         {
 
             float aux[grupos[cluster].num];
-            for (int pal=0;pal=grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
+            for (int pal=0;pal<grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
             {
                 aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
             }
@@ -155,7 +155,7 @@ void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisi
             {
                 ordenado = 1;
                 float valor_aux; // Variable auxiliar para hacer el intercambio
-                for (int actual;actual<grupos[cluster].num-1;actual++)
+                for (int actual = 0;actual<grupos[cluster].num-1;actual++)
                 {
                     if (aux[actual]>aux[actual+1])
                     {
