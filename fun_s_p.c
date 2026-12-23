@@ -10,9 +10,11 @@
 #include <float.h>      // DBL_MAX
 #include <string.h>
 #include <omp.h>
+#include <time.h>
 
 #include "def_gp.h"   // definiciones de constantes y estructuras de datos
 
+// Definiciones de tiempo
 
 /* 1 - Funciï¿½n para calcular la distancia entre dos palabras
        (distancia del coseno)
@@ -31,14 +33,14 @@ double dist_pal(float *pal1, float *pal2){
     float med_pal1 = sum_pal1/50;
     float med_pal2 = sum_pal2/50;
 
-    varxy, varxx, varyy = 0;
+    varxy = 0; varxx = 0; varyy = 0;
     for (int i = 0; i<50;i++) {
         varxy+=(pal1[i]-med_pal1)*(pal2[i]-med_pal2);
-        varxx+=pow(2,pal1[i]-med_pal1)*(pal1[i]-med_pal1);
-        varxx+=pow(2,pal2[i]-med_pal2);
+        varxx+=pow(((pal1[i]-med_pal1)*(pal1[i]-med_pal1)),2);
+        varyy+=pow(pal2[i]-med_pal2,2);
     }
 
-    pearson_cor = varxy/sqrt(varxx)*sqrt(varyy);
+    pearson_cor = varxy/sqrt((varxx)*sqrt(varyy));
     pearson_cor = (pearson_cor+1.0)/2.0;
     double dis = 1.0-pearson_cor;
 
@@ -54,7 +56,8 @@ double dist_pal(float *pal1, float *pal2){
        Salida:   grupo   vector de tamaï¿½o EMAX, con el grupo correspondiente a cada palabra
 ******************************************************************************************/
 void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *grupo){
-	int i,j;
+
+    int i,j;
 	double d,dmin;
  	#pragma omp parallel for private(j,d,dmin)
 	for (i=0;i<num_pal;i++){
@@ -68,7 +71,7 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 
 			}
 		}
-	} 
+	}
 }
 
 
@@ -95,9 +98,9 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 	int i, j, m, n;
 	double d, disp_min = DBL_MAX, suma_comp = 0.0;
 
-	#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
+#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
 	for (i = 0; i < num_clusters; i++) {
-		//Inicializar distancia maxima
+		//Inicializa>r distancia maxima
 		double cmax = 0.0;
 		int nm = grupos[i].num;
 
@@ -134,52 +137,79 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
        Salida:   dist_area anï¿½lisis de las areas: medianas mï¿½ximas y mï¿½nimas, y sus grupos -> array de struct analisis
 ******************************************************************************************/
 void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisis *dist_area){
+
     for (int tema=0;tema<TEMAS;tema++) // Recorrer todos los temas de area[EMAX][TEMAS].
     {
         struct analisis dist_area_aux;
-        dist_area_aux.mmax = 0;
-        dist_area_aux.mmin = 1;
+        dist_area_aux.mmax = -FLT_MAX; // Valor float más grande/pequeño posible
+        dist_area_aux.mmin = FLT_MAX;
+        dist_area_aux.grupo_max = -1;
+        dist_area_aux.grupo_min = -1;
 
-        for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
+        #pragma omp parallel
         {
 
-            float aux[grupos[cluster].num];
-            for (int pal=0;pal=grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
-            {
-                aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
-            }
+            struct analisis dist_area_local;
+            dist_area_local.mmax = -FLT_MAX;
+            dist_area_local.mmin = FLT_MAX;
+            dist_area_local.grupo_max = -1;
+            dist_area_local.grupo_min = -1;
 
-            //Ordenar el vector auxiliar para calcular la mediana.
-            int ordenado = 0;
-            while (ordenado == 0)
+            #pragma omp for nowait
+            for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
             {
-                ordenado = 1;
-                float valor_aux; // Variable auxiliar para hacer el intercambio
-                for (int actual;actual<grupos[cluster].num-1;actual++)
+                int n = grupos[cluster].num;
+                float *aux = malloc(n*sizeof(float)); // Creo un array aux con el mismo tamaño como número de palabra en el grupo correspondiente.
+                for (int pal=0;pal<grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
                 {
-                    if (aux[actual]>aux[actual+1])
-                    {
-                        ordenado = 0;
-                        valor_aux = aux[actual+1];
-                        aux[actual+1] = aux[actual];
-                        aux[actual] = valor_aux;
-                    }
+                    aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
                 }
 
-            }
+                //Ordenar el vector auxiliar para calcular la mediana.
+                int ordenado = 0;
+                while (ordenado == 0)
+                {
+                    ordenado = 1;
+                    float valor_aux; // Variable auxiliar para hacer el intercambio
+                    for (int actual=0;actual<grupos[cluster].num-1;actual++)
+                    {
+                        if (aux[actual]>aux[actual+1])
+                        {
+                            ordenado = 0;
+                            valor_aux = aux[actual+1];
+                            aux[actual+1] = aux[actual];
+                            aux[actual] = valor_aux;
+                        }
+                    }
 
-            // Calcular la mediana y comparar con valores mínimos y máximos.
+                }
 
-            float mediana_actual = aux[(grupos[cluster].num)/2];
-            if (mediana_actual < dist_area_aux.mmin)
-            {
-                dist_area_aux.mmin = mediana_actual;
-                dist_area_aux.grupo_min = cluster;
+                // Calcular la mediana y comparar con valores mínimos y máximos.
+                float mediana_actual = aux[n/2];
+                free(aux);
+                if (mediana_actual < dist_area_local.mmin)
+                {
+                    dist_area_local.mmin = mediana_actual;
+                    dist_area_local.grupo_min = cluster;
+                }
+                if (mediana_actual > dist_area_local.mmax)
+                {
+                    dist_area_local.mmax = mediana_actual;
+                    dist_area_local.grupo_max = cluster;
+                }
             }
-            else if (mediana_actual > dist_area_aux.mmax)
+            #pragma omp critical // Juntar los resultados parciales
             {
-                    dist_area_aux.mmax = mediana_actual;
-                    dist_area_aux.grupo_max = cluster;
+                if (dist_area_local.mmin<dist_area_aux.mmin)
+                {
+                    dist_area_aux.mmin = dist_area_local.mmin;
+                    dist_area_aux.grupo_min = dist_area_local.grupo_min;
+                }
+                if (dist_area_local.mmax>dist_area_aux.mmax)
+                {
+                    dist_area_aux.mmax = dist_area_local.mmax;
+                    dist_area_aux.grupo_max = dist_area_local.grupo_max;
+                }
             }
         }
         // Guardar el analisis del tema actual en la posición correspondiente.
@@ -212,51 +242,72 @@ void guardar_ordenado(struct medoide *medoid, int n, double dist, int pos){
 }
 
 void calcular_medoides(float pal[][DIMENSIONES], struct cluster *grupos, struct medoide **medoides){
-    int     i, j, k;
-    int     tam_grupo, elem1, elem2;
-    double  dist, dist_min;
+    double  dist_min; // Variables compartidas, se protegen en la region single y la critical.
     int     pos_min;
 
     // Inicializar la estructura
-    for(i=0; i<num_clusters; i++){
-        for(j=0; j<MEDKNN; j++){
-            medoides[i][j].dist = DBL_MAX;
-            medoides[i][j].pos = -1;
+
+
+    #pragma omp parallel // Todo dentro de una misma región paralela para no ir creando hilos muchas veces.
+    {
+        int i,j,k; // Variables privadas porque cada hilo declara las suyas.
+        int tam_grupo, elem1, elem2;
+        double dist;
+        #pragma omp for private(j) collapse(2) // Inicialzar el vector, se paraleliza sin problema
+        for(i=0; i<num_clusters; i++){
+            for(j=0; j<MEDKNN; j++){
+                medoides[i][j].dist = DBL_MAX;
+                medoides[i][j].pos = -1;
+            }
+        }
+
+        // Calcular los medoides y sus vecinos
+        for(i=0; i<num_clusters; i++){
+            // Calcular el medoide
+            tam_grupo = grupos[i].num;
+            #pragma omp single
+            {
+                dist_min = DBL_MAX;
+                pos_min = -1;
+            }
+
+            #pragma omp for
+            for(j=0; j<tam_grupo; j++){
+                elem1 = grupos[i].elem[j];
+                dist = 0.0;
+                for(k=0; k<tam_grupo; k++){
+                    elem2 = grupos[i].elem[k];
+                    dist += dist_pal(pal[elem1], pal[elem2]);
+                }
+                #pragma omp critical
+                if(dist < dist_min){
+                    dist_min = dist;
+                    pos_min = elem1;
+                }
+            }
+            #pragma omp single
+            if(pos_min!=-1){
+                medoides[i][0].dist = 0.0;
+                medoides[i][0].pos = pos_min;
+            }
+
+            // Buscar los vecinos del medoide
+            #pragma omp for
+            for(j=0; j<grupos[i].num; j++){
+                elem2 = grupos[i].elem[j];
+                if(elem2!=pos_min){
+                    dist = dist_pal(pal[pos_min], pal[elem2]);
+                    #pragma omp critical // Varios hilos guardan a la vez y se puede perder el valor guardado o duplicar.
+                    guardar_ordenado(medoides[i]+1, MEDKNN-1, dist, elem2);
+                }
+            }
         }
     }
 
-    // Calcular los medoides y sus vecinos
-    for(i=0; i<num_clusters; i++){
-        // Calcular el medoide
-        tam_grupo = grupos[i].num;
-        dist_min = DBL_MAX;
-        pos_min = -1;
-        for(j=0; j<tam_grupo; j++){
-            elem1 = grupos[i].elem[j];
-            dist = 0.0;
-            for(k=0; k<tam_grupo; k++){
-                elem2 = grupos[i].elem[k];
-                dist += dist_pal(pal[elem1], pal[elem2]);
-            }
-            if(dist < dist_min){
-                dist_min = dist;
-                pos_min = elem1;
-            }
-        }
-        if(pos_min!=-1){
-            medoides[i][0].dist = 0.0;
-            medoides[i][0].pos = pos_min;
-        }
 
-        // Buscar los vecinos del medoide
-        for(j=0; j<grupos[i].num; j++){
-            elem2 = grupos[i].elem[j];
-            if(elem2!=pos_min){
-                dist = dist_pal(pal[pos_min], pal[elem2]);
-                guardar_ordenado(medoides[i]+1, MEDKNN-1, dist, elem2);
-            }
-        }
-    }
+
+
+
 }
 
 
@@ -264,7 +315,7 @@ void calcular_medoides(float pal[][DIMENSIONES], struct cluster *grupos, struct 
 **************************************************************/
 void inicializar_centroides (float cent[][DIMENSIONES])
 {
-  int  i, j;
+  int  i, j; // No compensa paralelizar, solo num_cluster veces, y rand() no daria los mimos resultados
   float rnd;
   srand (13);
   for (i=0; i<num_clusters; i++)
@@ -292,13 +343,14 @@ int calc_centroides (float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *g
     // Nuevos centroides: medias de las variables de cada dimensiï¿½n de los miembros
     // grupo: grupo al que pertenece cada palabra
     // sumas: suma de los valores de las variables de los miembros de cada grupo; el ï¿½ltimo elemento guarda la cantidad
-
+    #pragma omp parallel for collapse(2) private(j)
     for (i=0; i<num_clusters; i++)
     for (j=0; j<DIMENSIONES+1; j++)
       sumas[i][j] = 0.0;
 
     // Se procesan muchas palabras en paralelo, aunque la mayor parte del cï¿½lculo
     // se realiza en una variable de reducciï¿½n.
+    #pragma omp parallel for private(j) reduction(+:sumas[:num_clusters][:DIMENSIONES+1])
     for (i=0; i<num_pal; i++){
       for (j=0; j<DIMENSIONES; j++)
         sumas[grupo[i]][j] += pal[i][j];  // sumar los valores de los miembros de cada grupo para cada variable
@@ -307,6 +359,7 @@ int calc_centroides (float pal[][DIMENSIONES], float cent[][DIMENSIONES], int *g
     }
 
     // Calcular los nuevos centroides de los grupos y decidir si se debe terminar (DELTA1)
+    #pragma omp parallel for private(j,dis_cent) reduction(&&:fin) // Aplicamos un reduction de AND con el fin, porque con que uno sea 0 hay que continuar
     for (i=0; i<num_clusters; i++)
     {
       if (sumas[i][DIMENSIONES] > 0)        // el grupo no estï¿½ vacï¿½o
