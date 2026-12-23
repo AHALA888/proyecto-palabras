@@ -1,0 +1,147 @@
+Ejecutando en serie:
+   T_lectura:         8.628 s
+   T_clasificacion: 293.223 s
+   T_medoides:      195.642 s
+   T_areas:          28.769 s
+   T_escritura:       0.001 s
+   T_TOTAL:         330.621 s
+Ejecutando con 2 hilos:  en reparto static
+   T_lectura:         4.351 s
+   T_clasificacion: 139.671 s
+   T_medoides:      116.912 s
+   T_areas:          14.938 s
+   T_escritura:       0.001 s
+   T_TOTAL:         158.960 s
+Ejecutando con 4 hilos:  en reparto static
+   T_lectura:         4.741 s
+   T_clasificacion:  78.900 s
+   T_medoides:       48.465 s
+   T_areas:           8.351 s
+   T_escritura:       0.001 s
+   T_TOTAL:          91.992 s
+Ejecutando con 8 hilos:  en reparto static
+   T_lectura:         4.354 s
+   T_clasificacion:  44.561 s
+   T_medoides:       24.590 s
+   T_areas:           4.598 s
+   T_escritura:       0.001 s
+   T_TOTAL:          53.514 s
+Ejecutando con 16 hilos:  en reparto static
+   T_lectura:         4.350 s
+   T_clasificacion:  27.708 s
+   T_medoides:       12.592 s
+   T_areas:           3.370 s
+   T_escritura:       0.001 s
+   T_TOTAL:          35.429 s
+Ejecutando con 32 hilos:  en reparto static
+   T_lectura:         4.356 s
+   T_clasificacion:  19.887 s
+   T_medoides:        8.881 s
+   T_areas:           2.613 s
+   T_escritura:       0.001 s
+   T_TOTAL:          26.857 s
+Ejecutando con 2 hilos:  en reparto dynamic,1
+   T_lectura:         4.352 s
+   T_clasificacion: 130.431 s
+   T_medoides:      101.892 s
+   T_areas:          12.969 s
+   T_escritura:       0.001 s
+   T_TOTAL:         147.753 s
+Ejecutando con 4 hilos:  en reparto dynamic,1
+   T_lectura:         4.356 s
+   T_clasificacion:  65.742 s
+   T_medoides:       48.558 s
+   T_areas:           6.822 s
+   T_escritura:       0.001 s
+   T_TOTAL:          76.922 s
+Ejecutando con 8 hilos:  en reparto dynamic,1
+   T_lectura:         4.361 s
+   T_clasificacion:  38.837 s
+   T_medoides:       24.889 s
+   T_areas:           4.421 s
+   T_escritura:       0.001 s
+   T_TOTAL:          47.620 s
+Ejecutando con 16 hilos:  en reparto dynamic,1
+   T_lectura:         4.368 s
+   T_clasificacion:  25.095 s
+   T_medoides:       12.392 s
+   T_areas:           3.219 s
+   T_escritura:       0.001 s
+   T_TOTAL:          32.683 s
+Ejecutando con 32 hilos:  en reparto dynamic,1
+   T_lectura:         4.697 s
+   T_clasificacion:  32.308 s
+   T_medoides:       12.772 s
+   T_areas:           3.683 s
+   T_escritura:       0.002 s
+   T_TOTAL:          40.691 s
+Ejecutando con 2 hilos:  en reparto dynamic,16
+   T_lectura:         4.350 s
+   T_clasificacion: 158.401 s
+   T_medoides:       96.715 s
+   T_areas:          16.131 s
+   T_escritura:       0.001 s
+   T_TOTAL:         178.883 s
+Ejecutando con 4 hilos:  en reparto dynamic,16
+   T_lectura:         4.362 s
+   T_clasificacion: 105.866 s
+   T_medoides:       48.618 s
+   T_areas:           9.338 s
+   T_escritura:       0.001 s
+   T_TOTAL:         119.567 s
+Ejecutando con 8 hilos:  en reparto dynamic,16
+   T_lectura:         4.350 s
+   T_clasificacion: 100.277 s
+   T_medoides:       24.537 s
+   T_areas:           9.335 s
+   T_escritura:       0.001 s
+   T_TOTAL:         113.963 s
+Ejecutando con 16 hilos:  en reparto dynamic,16
+   T_lectura:         4.344 s
+   T_clasificacion:  97.904 s
+   T_medoides:       12.687 s
+   T_areas:           9.529 s
+   T_escritura:       0.001 s
+   T_TOTAL:         111.778 s
+Ejecutando con 32 hilos:  en reparto dynamic,16
+   T_lectura:         4.357 s
+   T_clasificacion:  96.302 s
+   T_medoides:        6.894 s
+   T_areas:           9.398 s
+   T_escritura:       0.001 s
+   T_TOTAL:         110.058 s
+Ejecutando con 2 hilos:  en reparto guided
+   T_lectura:         4.344 s
+   T_clasificacion: 129.095 s
+   T_medoides:       97.705 s
+   T_areas:          12.970 s
+   T_escritura:       0.001 s
+   T_TOTAL:         146.410 s
+Ejecutando con 4 hilos:  en reparto guided
+   T_lectura:         4.354 s
+   T_clasificacion:  66.083 s
+   T_medoides:       48.478 s
+   T_areas:           6.649 s
+   T_escritura:       0.001 s
+   T_TOTAL:          77.087 s
+Ejecutando con 8 hilos:  en reparto guided
+   T_lectura:         4.356 s
+   T_clasificacion:  36.195 s
+   T_medoides:       24.414 s
+   T_areas:           4.281 s
+   T_escritura:       0.001 s
+   T_TOTAL:          44.833 s
+Ejecutando con 16 hilos:  en reparto guided
+   T_lectura:         4.356 s
+   T_clasificacion:  23.900 s
+   T_medoides:       12.363 s
+   T_areas:           3.119 s
+   T_escritura:       0.001 s
+   T_TOTAL:          31.376 s
+Ejecutando con 32 hilos:  en reparto guided
+   T_lectura:         4.352 s
+   T_clasificacion:  18.387 s
+   T_medoides:        7.060 s
+   T_areas:           2.620 s
+   T_escritura:       0.001 s
+   T_TOTAL:          25.361 s

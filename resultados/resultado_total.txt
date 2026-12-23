@@ -1,0 +1,2499 @@
+Ejecutando en serie:
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         8.628 s
+   T_clasificacion: 293.223 s
+   T_medoides:      195.642 s
+   T_areas:          28.769 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         330.621 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaño de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 2 hilos:  en reparto static
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.351 s
+   T_clasificacion: 139.671 s
+   T_medoides:      116.912 s
+   T_areas:          14.938 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         158.960 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 4 hilos:  en reparto static
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.741 s
+   T_clasificacion:  78.900 s
+   T_medoides:       48.465 s
+   T_areas:           8.351 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          91.992 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 8 hilos:  en reparto static
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.354 s
+   T_clasificacion:  44.561 s
+   T_medoides:       24.590 s
+   T_areas:           4.598 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          53.514 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 16 hilos:  en reparto static
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.350 s
+   T_clasificacion:  27.708 s
+   T_medoides:       12.592 s
+   T_areas:           3.370 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          35.429 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 32 hilos:  en reparto static
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.356 s
+   T_clasificacion:  19.887 s
+   T_medoides:        8.881 s
+   T_areas:           2.613 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          26.857 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 2 hilos:  en reparto dynamic,1
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.352 s
+   T_clasificacion: 130.431 s
+   T_medoides:      101.892 s
+   T_areas:          12.969 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         147.753 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 4 hilos:  en reparto dynamic,1
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.356 s
+   T_clasificacion:  65.742 s
+   T_medoides:       48.558 s
+   T_areas:           6.822 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          76.922 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 8 hilos:  en reparto dynamic,1
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.361 s
+   T_clasificacion:  38.837 s
+   T_medoides:       24.889 s
+   T_areas:           4.421 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          47.620 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 16 hilos:  en reparto dynamic,1
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.368 s
+   T_clasificacion:  25.095 s
+   T_medoides:       12.392 s
+   T_areas:           3.219 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          32.683 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 32 hilos:  en reparto dynamic,1
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.697 s
+   T_clasificacion:  32.308 s
+   T_medoides:       12.772 s
+   T_areas:           3.683 s
+   T_escritura:       0.002 s
+   ===============================
+   T_TOTAL:          40.691 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 2 hilos:  en reparto dynamic,16
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.350 s
+   T_clasificacion: 158.401 s
+   T_medoides:       96.715 s
+   T_areas:          16.131 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         178.883 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 4 hilos:  en reparto dynamic,16
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.362 s
+   T_clasificacion: 105.866 s
+   T_medoides:       48.618 s
+   T_areas:           9.338 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         119.567 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 8 hilos:  en reparto dynamic,16
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.350 s
+   T_clasificacion: 100.277 s
+   T_medoides:       24.537 s
+   T_areas:           9.335 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         113.963 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 16 hilos:  en reparto dynamic,16
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.344 s
+   T_clasificacion:  97.904 s
+   T_medoides:       12.687 s
+   T_areas:           9.529 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         111.778 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 32 hilos:  en reparto dynamic,16
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.357 s
+   T_clasificacion:  96.302 s
+   T_medoides:        6.894 s
+   T_areas:           9.398 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         110.058 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 2 hilos:  en reparto guided
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.344 s
+   T_clasificacion: 129.095 s
+   T_medoides:       97.705 s
+   T_areas:          12.970 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         146.410 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 4 hilos:  en reparto guided
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.354 s
+   T_clasificacion:  66.083 s
+   T_medoides:       48.478 s
+   T_areas:           6.649 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          77.087 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 8 hilos:  en reparto guided
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.356 s
+   T_clasificacion:  36.195 s
+   T_medoides:       24.414 s
+   T_areas:           4.281 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          44.833 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 16 hilos:  en reparto guided
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.356 s
+   T_clasificacion:  23.900 s
+   T_medoides:       12.363 s
+   T_areas:           3.119 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          31.376 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
+Ejecutando con 32 hilos:  en reparto guided
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 12
+   Numero de grupos: 45 -- Numero de iteraciones: 12
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.352 s
+   T_clasificacion:  18.387 s
+   T_medoides:        7.060 s
+   T_areas:           2.620 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:          25.361 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.040  0.327  0.374  0.272  0.372  0.032  0.022  0.759  0.006  0.048  0.015  0.154  0.234  0.060 -0.451 -0.137  0.137 -0.194 -0.281 -0.165  0.180  0.240  0.038  0.220  0.063 -0.231  0.343 -0.471  0.400  0.036 -0.781 -0.119  0.319 -0.014 -0.289 -0.096 -0.154 -0.465  0.166  0.480 -0.236 -0.075 -0.202  0.007  0.189 -0.085 -0.502 -0.333 -0.169 -0.330
+
+  cent20 --  -0.341 -0.338 -0.328 -0.174 -0.200  0.224  0.126  0.304  0.011 -0.045 -0.306 -0.133  0.253 -0.732  0.380  0.052  0.177 -0.240  0.021 -0.194 -0.721  0.055 -0.277  0.199  0.256 -0.065 -0.230 -0.068 -0.047 -0.022 -0.041  0.393 -0.170 -0.218 -0.326  0.529  0.464  1.657 -0.067  0.069 -0.156 -0.050  0.170  0.386  0.162  0.141 -0.021  0.077  0.369  0.196
+
+  cent40 --   0.181  0.737  0.130  0.560 -0.194 -0.052  0.150  0.296 -0.346  0.418 -0.228 -0.302 -0.162  0.202 -0.562 -0.508  0.256 -0.670 -0.127 -0.515  0.110  0.321  0.091  0.116 -0.067  0.107  0.751 -0.054  0.431  0.001  0.125 -0.304  0.241 -0.162  0.214  0.302 -0.246 -0.354  0.098 -0.286  0.287  0.278 -0.378 -0.024  0.364  0.345  0.189 -0.604 -0.198 -0.246
+
+ >> Tamaï¿½o de los grupos: 45 grupos
+
+     4301     2697     3761     2112     3011     4496     2889     3269     3223     3691
+     4432     4899     1894     4663     3435     3339     3207     3992     2930     3479
+     3597     4961     7273     3280     3196     3955     3384     4217     2695     4269
+     3769     4352     1708     3427     3316     4350     3182     7770     1909     5161
+     3092     6529     3140     3566     4182
+
+ >> Compacidad de los grupos
+
+     0.74     0.78     0.73     0.73     0.73     0.75     0.73     0.74     0.73     0.75
+     0.70     0.74     0.71     0.74     0.70     0.73     0.76     0.75     0.77     0.73
+     0.72     0.75     0.75     0.70     0.74     0.74     0.74     0.76     0.72     0.74
+     0.75     0.77     0.71     0.74     0.76     0.74     0.73     0.72     0.71     0.75
+     0.75     0.75     0.75     0.75     0.74
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.68 -  37 (keeping     )   0.42 -  14 (12.55       )
+  Area:  1 (mathematics )   0.70 -  37 (keeping     )   0.41 -  19 (frog        )
+  Area:  2 (astronomy   )   0.62 -  27 (abid        )   0.42 -   9 (kummer      )
+  Area:  3 (physics     )   0.67 -  20 (inspired    )   0.41 -  27 (abid        )
+  Area:  4 (chemistry   )   0.63 -  37 (keeping     )   0.41 -  14 (12.55       )
+  Area:  5 (life        )   0.72 -  37 (keeping     )   0.43 -  35 (terrill     )
+  Area:  6 (earth       )   0.63 -  37 (keeping     )   0.44 -  32 (4:25        )
+  Area:  7 (agriculture )   0.69 -  37 (keeping     )   0.43 -  44 (kimura      )
+  Area:  8 (medical     )   0.72 -  37 (keeping     )   0.41 -  27 (abid        )
+  Area:  9 (technology  )   0.68 -  37 (keeping     )   0.44 -  40 (painewebber )
+  Area: 10 (anthropology)   0.60 -  20 (inspired    )   0.43 -  40 (painewebber )
+  Area: 11 (demographics)   0.70 -   4 (canned      )   0.44 -  27 (abid        )
+  Area: 12 (economic    )   0.70 -  37 (keeping     )   0.42 -  31 (hedlund     )
+  Area: 13 (geography   )   0.69 -  37 (keeping     )   0.43 -  24 (nni         )
+  Area: 14 (history     )   0.73 -  37 (keeping     )   0.41 -  31 (hedlund     )
+  Area: 15 (judicial    )   0.66 -  37 (keeping     )   0.43 -  40 (painewebber )
+  Area: 16 (linguistics )   0.63 -  21 (blithely    )   0.41 -  30 (substrate   )
+  Area: 17 (pedagogy    )   0.71 -  10 (73.5        )   0.43 -  31 (hedlund     )
+  Area: 18 (politic     )   0.71 -  37 (keeping     )   0.45 -  35 (terrill     )
+  Area: 19 (psychology  )   0.67 -  15 (separatist  )   0.41 -  44 (kimura      )
+  Area: 20 (art         )   0.75 -  37 (keeping     )   0.43 -  27 (abid        )
+  Area: 21 (sociology   )   0.63 -  37 (keeping     )   0.42 -  44 (kimura      )
+  Area: 22 (ethics      )   0.61 -  37 (keeping     )   0.42 -  43 (woodworth   )
+  Area: 23 (philosophy  )   0.68 -  23 (allen       )   0.42 -  14 (12.55       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: heywood morley seaton cowley bradfield broughton woodhouse merton addison blackwood
+Grupo:   1; Medoide: championship tournament finals championships champions title won team winning qualifying
+Grupo:   2; Medoide: minsiter vice-prime minstry ex-finance inder sartaj yongchaiyudh chaowalit medgyessy minister
+Grupo:   3; Medoide: noo ree rah kah bah sah mahl mahr kow neh
+Grupo:   4; Medoide: canned bottled roasted beans cooked chicken noodles dried soup tomatoes
+Grupo:   5; Medoide: osorio soares mendez amaral orellana neto villanueva gerardo ricardo monteiro
+Grupo:   6; Medoide: towed moored ship vessel docked barge ships boats towing boat
+Grupo:   7; Medoide: volos aalborg olympiacos randers paok veria panionios iraklis fredericia bengaluru
+Grupo:   8; Medoide: variables discrete parameters finite probabilities parameter formula_2 probability formula_1 formula_4
+Grupo:   9; Medoide: kummer praag twomey laursen machover lienhard haug stoddart guarino bubb
+Grupo:  10; Medoide: 73.5 73.8 75.9 68.5 72.3 60.5 73.9 61.5 74.9 65.3
+Grupo:  11; Medoide: oversized oversize leather shiny bulky shoes sunglasses jacket sported hats
+Grupo:  12; Medoide: 1682 1686 1681 1684 1673 1683 1674 1613 1716 1634
+Grupo:  13; Medoide: marcha juego busca palabra numero oficina proyecto voz dentro mujer
+Grupo:  14; Medoide: 12.55 11.46 15.55 10.55 8.48 11.85 7.98 8.72 14.05 9.52
+Grupo:  15; Medoide: separatist separatists kurdish guerrillas rebels secessionist rebel guerrilla chechen breakaway
+Grupo:  16; Medoide: handheld devices ipod portable touchscreen desktop console laptop pc consoles
+Grupo:  17; Medoide: celanese hoechst metallgesellschaft hochtief montedison degussa clariant ciba nv severstal
+Grupo:  18; Medoide: boivin trejos ghislain teles leuthard neiss gines brunet betancur peguero
+Grupo:  19; Medoide: frog snake toad lizard dwarf monkey rabbit snakes shark tailed
+Grupo:  20; Medoide: inspired inspiration famous style contemporary musical influenced theme works modern
+Grupo:  21; Medoide: blithely cheerfully callously hesitating politely dissuaded reflexively tactfully fearfully habitually
+Grupo:  22; Medoide: nastiness dullness meanness silliness timidity venality absurdities clumsiness amorality grimness
+Grupo:  23; Medoide: allen freeman griffin moore parker wilson cooper clark thompson miller
+Grupo:  24; Medoide: nni stt kompas bss kna ilna newsasia ctn mediafax naharnet
+Grupo:  25; Medoide: washingtonians chicagoans houstonians bostonians minnesotans arizonans alabamians englanders ohioans angelenos
+Grupo:  26; Medoide: sargon cambyses sennacherib shapur valentinian chandragupta assyria heraclius xerxes artaxerxes
+Grupo:  27; Medoide: abid ashraf mansoor akram ahmad qazi othman nasir ghafoor uddin
+Grupo:  28; Medoide: druggie grifter ex-con pothead yuppie lothario helpmate plaything seductress sociopath
+Grupo:  29; Medoide: heinze belanger veron hejduk leclair crespo tanguay alou robitaille demichelis
+Grupo:  30; Medoide: substrate substrates membrane molecules molecule hydrophobic oxidized crystalline soluble membranes
+Grupo:  31; Medoide: hedlund novick haugen rymer mcmullin knudson carmody steitz helwig gilkes
+Grupo:  32; Medoide: 4:25 2:40 3:25 4:40 3:20 1:20 6:35 1:50 2:45 2:55
+Grupo:  33; Medoide: aerosmith r.e.m. u2 jovi coldplay frontman springsteen radiohead metallica blondie
+Grupo:  34; Medoide: countrywoman compatriot likhovtseva countryman unseeded dementieva breezed dinara clijsters myskina
+Grupo:  35; Medoide: terrill tasker susser mims barash lonnie taliaferro corriher witmer tollefson
+Grupo:  36; Medoide: asthma diabetes chronic respiratory illnesses sufferers allergies hypertension arthritis symptoms
+Grupo:  37; Medoide: keeping keep putting without still kept our so rather even
+Grupo:  38; Medoide: 127 152 124 121 133 122 143 159 117 178
+Grupo:  39; Medoide: esmeraldas guayas enga misiones chanthaburi loja neuquen pazardzhik sergipe haskovo
+Grupo:  40; Medoide: painewebber witter salomon govett warburg prudential nikko bzw selz pincus
+Grupo:  41; Medoide: uckfield northallerton wymondham strathfield dubbo welshpool wellingborough strood uxbridge limavady
+Grupo:  42; Medoide: yoo hee ahn soo chee joo dee moo jah bohn
+Grupo:  43; Medoide: woodworth cherkasky berardino poltrack levitan isaacson abramson lapham nevins stackpole
+Grupo:  44; Medoide: kimura takuya takagi takahashi sakurai ranjit sato yoshida harada singh
