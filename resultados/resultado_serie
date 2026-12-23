@@ -1,0 +1,103 @@
+
+ >> Ejecucion secuencial
+   Numero de grupos: 35 -- Numero de iteraciones: 1
+
+   Tiempos de ejecucion
+
+   T_lectura:         4.240 s
+   T_clasificacion: 140.254 s
+   T_medoides:      275.726 s
+   T_areas:          36.264 s
+   T_escritura:       0.001 s
+   ===============================
+   T_TOTAL:         180.759 s
+
+
+ >> Centroides 0, 20, 40...
+
+  cent 0 --  -0.087  0.185 -0.089  0.320  0.208  0.269 -0.247  0.532  0.217 -0.290 -0.030  0.269 -0.007  0.195 -0.294 -0.355  0.316 -0.078 -0.194 -0.131 -0.086  0.103  0.136  0.077 -0.344 -0.331  0.207 -0.161  0.206  0.388  0.139 -0.256  0.342  0.222 -0.393  0.093 -0.045 -0.302  0.054  0.041 -0.195  0.345 -0.107 -0.153 -0.122 -0.213  0.075 -0.036  0.182 -0.308
+
+  cent20 --  -0.262 -0.480 -0.193  0.023  0.041  0.084 -0.063  0.118 -0.112 -0.210 -0.286  0.461  0.263 -0.072  0.013 -0.272  0.189  0.107 -0.154 -0.120 -0.478 -0.039 -0.189  0.118  0.213 -0.278 -0.388 -0.146 -0.073  0.114 -0.008 -0.002  0.186 -0.241 -0.213  0.058  0.287  0.875 -0.271 -0.054 -0.183  0.331  0.053 -0.004 -0.193 -0.281  0.061 -0.014  0.299  0.365
+
+ >> Tama�o de los grupos: 35 grupos
+
+     2841     3645     6807     5632     4065     7067     2124     3174     4502     6058
+     3549     6932     5383     2934     4742     3616     3832     5708     5196     5752
+     5080    10282     9321     8572     2343     5693     2214     5102     3890     4929
+     2343     2745     4295     5755     3877
+
+ >> Compacidad de los grupos
+
+     1.38     1.31     1.52     1.54     1.37     1.47     1.37     1.32     1.50     1.52
+     1.24     1.52     1.65     1.24     1.44     1.21     1.49     1.33     1.43     1.38
+     1.47     1.48     1.56     1.64     1.37     1.42     1.27     1.56     1.46     1.64
+     1.77     1.38     1.55     1.44     1.61
+
+ >> Analisis de las areas (medianas)
+
+ Area.  M_max - Grupo   M_min - Grupo
+ ====================================
+  Area:  0 (logic       )   0.57 -  23 (briggs      )   0.43 -  14 (20.12       )
+  Area:  1 (mathematics )   0.55 -  21 (reticence   )   0.42 -   0 (dowden      )
+  Area:  2 (astronomy   )   0.56 -  26 (krum        )   0.46 -  14 (20.12       )
+  Area:  3 (physics     )   0.55 -  20 (conjures    )   0.44 -   2 (theis       )
+  Area:  4 (chemistry   )   0.56 -  23 (briggs      )   0.42 -  13 (comer       )
+  Area:  5 (life        )   0.58 -  23 (briggs      )   0.43 -  24 (ebc         )
+  Area:  6 (earth       )   0.55 -  23 (briggs      )   0.44 -  16 (sneakily    )
+  Area:  7 (agriculture )   0.57 -  23 (briggs      )   0.42 -  24 (ebc         )
+  Area:  8 (medical     )   0.55 -  15 (agitating   )   0.44 -  14 (20.12       )
+  Area:  9 (technology  )   0.57 -  20 (conjures    )   0.45 -   3 (borgen      )
+  Area: 10 (anthropology)   0.55 -  20 (conjures    )   0.45 -   8 (characterizing)
+  Area: 11 (demographics)   0.60 -  20 (conjures    )   0.44 -  24 (ebc         )
+  Area: 12 (economic    )   0.57 -   1 (blount      )   0.43 -  34 (spangler    )
+  Area: 13 (geography   )   0.56 -  20 (conjures    )   0.44 -  24 (ebc         )
+  Area: 14 (history     )   0.58 -  23 (briggs      )   0.44 -  25 (soldiery    )
+  Area: 15 (judicial    )   0.57 -  15 (agitating   )   0.44 -   3 (borgen      )
+  Area: 16 (linguistics )   0.56 -  21 (reticence   )   0.45 -   6 (incl.       )
+  Area: 17 (pedagogy    )   0.56 -  10 (ths         )   0.46 -   2 (theis       )
+  Area: 18 (politic     )   0.59 -  23 (briggs      )   0.45 -  13 (comer       )
+  Area: 19 (psychology  )   0.57 -  15 (agitating   )   0.44 -  24 (ebc         )
+  Area: 20 (art         )   0.55 -  23 (briggs      )   0.43 -  24 (ebc         )
+  Area: 21 (sociology   )   0.56 -  20 (conjures    )   0.45 -   9 (keil        )
+  Area: 22 (ethics      )   0.57 -  10 (ths         )   0.45 -   2 (theis       )
+  Area: 23 (philosophy  )   0.59 -  23 (briggs      )   0.44 -  14 (20.12       )
+
+
+
+>> Medoides de los grupos:
+
+Grupo:   0; Medoide: dowden monogenean andym mowat semling oliphant cordy liebowitz brindley rinzler
+Grupo:   1; Medoide: blount morrall earl jamarcus tailback boykins tyrone toombs lofa byron
+Grupo:   2; Medoide: theis gerassimos anscor castelveter millerwise flateau corallo parnham mondano whitlow
+Grupo:   3; Medoide: borgen entifadh stuhn kaht eeb spoh sheed tsoo sih bereuter
+Grupo:   4; Medoide: 261,000 780,000 290,000 185,000 275,000 570,000 420,000 209,000 415,000 236,000
+Grupo:   5; Medoide: quinones babineaux lemus amador sathyavagiswaran sayan sandoval quintana mendoza garza
+Grupo:   6; Medoide: incl. kelurahan onlyinclude ، mdul jjmc89 emausbot soflá jevansen x28
+Grupo:   7; Medoide: lopatin nolde ingrosso thunberg foerster carcaterra fechner cavalera ozuna garrix
+Grupo:   8; Medoide: characterizing contradictory contradict opinions empirical viewpoints methodological divergent qualitative subjective
+Grupo:   9; Medoide: keil talamona fahrinkrug levkovich alphons spota dallal wiese orie ravitz
+Grupo:  10; Medoide: ths suscribir 108.3 85.1 85.3 111.6 101.8 86.2 91.8 112.4
+Grupo:  11; Medoide: re-using reusing scavenged recycles syringes recyclable pakka re-use reuse reused
+Grupo:  12; Medoide: ― sluglines niyamasabha taishō campionato tankōbon allsvenskan coppa puroks sammelan
+Grupo:  13; Medoide: comer parte pero aun porque latinoamericanos stovall voyles mawr algunos
+Grupo:  14; Medoide: 20.12 10.93 12.71 11.16 12.68 12.65 11.72 12.86 11.58 12.82
+Grupo:  15; Medoide: agitating anti-government leftists pro-independence militias pro-democracy unions zapatistas 404-222-2002 anti-chinese
+Grupo:  16; Medoide: sneakily diabolically cunningly audaciously hypnotically ingratiating believably maniacally imaginatively perversely
+Grupo:  17; Medoide: twinned qeshlāq nord muntenia trøndelag noord -0500 bačka banat u-bahn
+Grupo:  18; Medoide: rémi veech rehmer lazare de-luz exupéry église léonard illuminator stanislaw
+Grupo:  19; Medoide: lit. iast phalacrocoracidae kuw ____________ । fusca técnicos syn. prov
+Grupo:  20; Medoide: conjures vivid evokes surreal nostalgic haunting fascinating retelling eerie memories
+Grupo:  21; Medoide: reticence pessimism skepticism unhappiness uneasiness misgivings scepticism impatience nervousness reluctance
+Grupo:  22; Medoide: poseurs kidgear stalinists exhibitionists louts voyeurs eccentrics obstructionists suburbanites dupes
+Grupo:  23; Medoide: briggs j. smith jr. b. h. lewis william l. e.
+Grupo:  24; Medoide: ebc direkt irib kereta ilna grs khazanah warisan talpa yayasan
+Grupo:  25; Medoide: soldiery bruneian guaraní waders shalwar harems nisei rooters enslavers tirailleurs
+Grupo:  26; Medoide: krum mundhir firuz moson yaroslava erzhu zemplén qajar udai holien
+Grupo:  27; Medoide: hrm toder nama kongu analgesia tbi cbt ibni synuclein scada
+Grupo:  28; Medoide: oafish sociopathic egomaniacal narcissistic lecherous loutish fantasist lovably introverted curmudgeonly
+Grupo:  29; Medoide: chalked ibovespa rebounded quarter profits gains bourse recouped lacklustre notching
+Grupo:  30; Medoide: frees freeing extradite extort disarm decides 4555 unconditionally refuses marry
+Grupo:  31; Medoide: gruber gruenigen rainer kathrin stangassinger seizinger katja loitzl morgenstern walchhofer
+Grupo:  32; Medoide: larkin baseman homered fielder griffey outfielder hitter aaron shortstop catcher
+Grupo:  33; Medoide: sykes james drummer richard john bassist billy neil robert nick
+Grupo:  34; Medoide: spangler mckissack bogusław imagineering yorba joslyn arkoff wachner r.c. anastasi
