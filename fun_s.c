@@ -23,7 +23,8 @@
 double dist_pal(float *pal1, float *pal2){
     // POR HACER
     // Calcular la distancia entre dos elementos (distancia de correlaciï¿½n)
-    double pearson_cor, sum_pal1, sum_pal2, varxy, varxx, varyy;
+    double pearson_cor, varxy, varxx, varyy;
+    double sum_pal1 = 0, sum_pal2 = 0;
     for (int i=0;i<50;i++){
         sum_pal1 += pal1[i];
         sum_pal2 += pal2[i];
@@ -31,14 +32,14 @@ double dist_pal(float *pal1, float *pal2){
     float med_pal1 = sum_pal1/50;
     float med_pal2 = sum_pal2/50;
 
-    varxy, varxx, varyy = 0;
+    varxy = 0; varxx = 0; varyy = 0;
     for (int i = 0; i<50;i++) {
         varxy+=(pal1[i]-med_pal1)*(pal2[i]-med_pal2);
-        varxx+=pow(2,pal1[i]-med_pal1)*(pal1[i]-med_pal1);
-        varxx+=pow(2,pal2[i]-med_pal2);
+        varxx+=pow(((pal1[i]-med_pal1)*(pal1[i]-med_pal1)),2);
+        varyy+=pow(pal2[i]-med_pal2,2);
     }
 
-    pearson_cor = varxy/sqrt(varxx)*sqrt(varyy);
+    pearson_cor = varxy/(sqrt(varxx)*sqrt(varyy));
     pearson_cor = (pearson_cor+1.0)/2.0;
     double dis = 1.0-pearson_cor;
 
