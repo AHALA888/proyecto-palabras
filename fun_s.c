@@ -35,14 +35,14 @@ double dist_pal(float *pal1, float *pal2){
     varxy = 0; varxx = 0; varyy = 0;
     for (int i = 0; i<50;i++) {
         varxy+=(pal1[i]-med_pal1)*(pal2[i]-med_pal2);
-        varxx+=pow(((pal1[i]-med_pal1)*(pal1[i]-med_pal1)),2);
+        varxx+=pow((pal1[i]-med_pal1),2);
         varyy+=pow(pal2[i]-med_pal2,2);
     }
 
     pearson_cor = varxy/(sqrt(varxx)*sqrt(varyy));
     pearson_cor = (pearson_cor+1.0)/2.0;
     double dis = 1.0-pearson_cor;
-
+    if (varxx == 0 || varyy == 0) return 1.0;
     return dis;
 }
 
@@ -114,7 +114,7 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 
 			for (j = 0; j < num_clusters; j++) {
 				//Calcula la dispersion minima de cada grupo
-				if (j == 1) continue;
+				if (j == i) continue;
 				d = dist_pal(pal[a], cent[j]);
 				if (d < disp_min) disp_min = d;
 				//Si la dispersion del grupo es menor a la dispersion minima, pone la actual como minima
@@ -138,13 +138,16 @@ void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisi
     for (int tema=0;tema<TEMAS;tema++) // Recorrer todos los temas de area[EMAX][TEMAS].
     {
         struct analisis dist_area_aux;
-        dist_area_aux.mmax = 0;
-        dist_area_aux.mmin = 1;
+        dist_area_aux.mmax = -FLT_MAX; // Valor float más grande/pequeño posible
+        dist_area_aux.mmin = FLT_MAX;
+        dist_area_aux.grupo_max = -1;
+        dist_area_aux.grupo_min = -1;
 
         for (int cluster=0;cluster<num_clusters;cluster++) // Recorrer los grupos[num_clusters], se comparan todos los grupos con el tema actual.
         {
-
-            float aux[grupos[cluster].num];
+            int n = grupos[cluster].num;
+            if (n==0) continue;
+            float *aux = malloc(n*sizeof(float)); // Creo un array aux con el mismo tamaño como número de palabra en el grupo correspondiente.
             for (int pal=0;pal<grupos[cluster].num;pal++) // Recorrer las probabilidades de las palabras de cada grupo[cluster]->grupo[cluster].elem[pal]
             {
                 aux[pal] = area[grupos[cluster].elem[pal]][tema]; // Guardando la probabilidad de cada palabra cada grupo en un vector auxialiar.
@@ -177,7 +180,7 @@ void analizar_areas (struct cluster *grupos, float area[][TEMAS], struct analisi
                 dist_area_aux.mmin = mediana_actual;
                 dist_area_aux.grupo_min = cluster;
             }
-            else if (mediana_actual > dist_area_aux.mmax)
+            if (mediana_actual > dist_area_aux.mmax)
             {
                     dist_area_aux.mmax = mediana_actual;
                     dist_area_aux.grupo_max = cluster;
