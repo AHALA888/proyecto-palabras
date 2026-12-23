@@ -59,6 +59,7 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 
     int i,j;
 	double d,dmin;
+ 	#pragma omp parallel for private(j,d,dmin)
 	for (i=0;i<num_pal;i++){
 		dmin=DBL_MAX;
 		grupo[i]=0;
@@ -72,7 +73,6 @@ void grupo_cercano (int num_pal, float pal[][DIMENSIONES], float cent[][DIMENSIO
 		}
 	}
 }
-
 
 
 
@@ -98,6 +98,7 @@ double validacion (float pal[][DIMENSIONES], struct cluster *grupos, float cent[
 	int i, j, m, n;
 	double d, disp_min = DBL_MAX, suma_comp = 0.0;
 
+#pragma omp parallel for schedule(dynamic) private(j,m,n,d) reduction(min:disp_min) reduction(+:suma_comp)
 	for (i = 0; i < num_clusters; i++) {
 		//Inicializa>r distancia maxima
 		double cmax = 0.0;
